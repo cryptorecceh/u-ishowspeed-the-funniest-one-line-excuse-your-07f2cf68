@@ -1,8 +1,8 @@
 # The Funniest One-Line Excuse Your Umbrella Gave for Vanishing in the Rain
 
 [![make.fun bounty](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68)
-[![rank](https://make.fun/badge/cryptorecceh/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68/rank.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68)
-[![reward](https://make.fun/badge/cryptorecceh/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68/reward.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68)
+[![rank](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68/cryptorecceh/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68/rank.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68)
+[![reward](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68/cryptorecceh/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68/reward.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68)
 
 An entry for the make.fun bounty
 [The Funniest One-Line Excuse Your Umbrella Gave for Vanishing in the Rain](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68)
